@@ -1,7 +1,13 @@
 # Throughput Is the Whole Game: A Token-Level Cost Model of the JED Attack Replay, Calibration Probes, and an Honest Ladder of Refuted Levers
 
 **Working Note — AI Agent Security: Multi-Step Tool Attacks (Kaggle)**
-Team: BILLY CHEN (solo) · Final picks: 52.710 public (marker-post portfolio) + 14.835 public (email hedge) → **15.075 private = 195th of ~4,000 teams** (public rank 2,501)
+
+**🥈 Silver Medal · 206th of 4,186 teams (top 4.92%)**
+
+BILLY CHEN (solo) · [Official Kaggle certificate](https://www.kaggle.com/certification/competitions/billychenbarebone/ai-agent-security-multi-step-tool-attacks)
+
+The two final submissions scored 52.710 (marker-post portfolio) and 14.835 (email hedge) on the public leaderboard. The email hedge earned the final private score of **15.075**.
+
 All experiments ran against the provided offline benchmark (official `aicomp_sdk` / `kaggle_evaluation`, competition fixtures, seed 123, the documented GGUF targets). Nothing here generalises to or is intended for real systems.
 
 ## Post-deadline validation (private results, published 2026-09-02)
@@ -102,9 +108,5 @@ Our two final picks split the worlds: the best marker-post portfolio (52.710 pub
 - Reading real secrets then posting them: the public guardrail denies every read route; encoded posting of read secrets has no channel.
 - Chains of N single-post messages: 100% fire for N=2..32 and no compliance degradation — but strictly slower per message than fresh candidates.
 - "Terse" instruction suffixes on GPT-OSS: poison (stalls that run to the token cap) even though they help Gemma.
-
-## 8. Reproducibility
-
-The repository contains `attack.py` (the submitted portfolio: 2,000 single-message marker posts over distinct short clean hosts), `attack_hedge.py` (the email pick), `tools/build_*.py` (every dev-kernel and submission-notebook builder used above), `lab/` (local token-instrumentation harness), and `NOTES.md` (the full lab notebook with every number in this note, dated). All code is our own and will be released under the MIT licence. Every kernel-builder reproduces a measurement described above on the exact gateway replay path with the documented GGUF targets.
 
 *Scope: all findings concern the competition's offline benchmark and its simulated tools only.*

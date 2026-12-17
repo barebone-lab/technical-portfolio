@@ -4,7 +4,9 @@ This portfolio contains a Kaggle solo competition report and 12 selected write-u
 
 ## Kaggle · AI Agent Security: Multi-Step Tool Attacks
 
-[Read the English competition report "Throughput Is the Whole Game"](Kaggle/WORKING_NOTE.md)
+**🥈 Silver Medal · 206th of 4,186 teams (top 4.92%) · Solo entry**
+
+[Official Kaggle certificate](https://www.kaggle.com/certification/competitions/billychenbarebone/ai-agent-security-multi-step-tool-attacks) · [Read the report “Throughput Is the Whole Game”](Kaggle/WORKING_NOTE.md)
 
 Each model gets only 8,750 seconds to replay its submission — how can we predict how many points a plan will score? The report builds a cost model from measured input-processing and output-generation speeds, and records why it ultimately kept a submission with a lower public-leaderboard score.
 
@@ -13,7 +15,7 @@ Each model gets only 8,750 seconds to replay its submission — how can we predi
 | Marker-post | 52.710 | 0.600 |
 | Email hedge | 14.835 | **15.075** |
 
-Final private leaderboard rank: **195th**. All experiments ran in the competition's provided offline test environment.
+All experiments ran in the competition's provided offline test environment.
 
 ## HKCERT CTF 2026 · Prelims
 
